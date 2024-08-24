@@ -9,10 +9,10 @@
 * Химчистка мягкой мебели и ковров: удаляем пятна и восстанавливаем первоначальный вид текстильных изделий - [https://cleacom.ru/himchistka-divana/](https://cleacom.ru/himchistka-divana/).
 * Мытье окон и фасадов: делаем окна прозрачными, а фасады – опрятными и презентабельными - [https://cleacom.ru/window-cleaning/](https://cleacom.ru/window-cleaning/).
 * Уборка после строительства: тщательно очищаем помещения от строительной пыли и остатков, готовим их к эксплуатации - [https://cleacom.ru/uborka-kvartir-posle-remonta/](https://cleacom.ru/uborka-kvartir-posle-remonta/).
-Уничтожение клопов: обработка квартир, комнат, загородных домово от постельных паразитов - [https://cleacom.ru/dezinsekciya/klopy/](https://cleacom.ru/dezinsekciya/klopy/)
-Уничтожение тараканов: дезинфекция квартир, офисов, ресторанов, магазинов от рыжих и черных тараканов - [https://cleacom.ru/dezinsekciya/unichtozhenie-tarakanov/](https://cleacom.ru/dezinsekciya/unichtozhenie-tarakanov/)
-Удаление плесени: обработка квартиры, ванны, санузлов, стен, потолка от черного грибка - [https://cleacom.ru/udalenie-pleseni/](https://cleacom.ru/udalenie-pleseni/) 
-Удаление неприятного запаха: дезинфекция помещений озоном или туманом, уничтожение пахучих веществ - [https://cleacom.ru/udalenie-zapahov/](https://cleacom.ru/udalenie-zapahov/)
+* Уничтожение клопов: обработка квартир, комнат, загородных домово от постельных паразитов - [https://cleacom.ru/dezinsekciya/klopy/](https://cleacom.ru/dezinsekciya/klopy/)
+* Уничтожение тараканов: дезинфекция квартир, офисов, ресторанов, магазинов от рыжих и черных тараканов - [https://cleacom.ru/dezinsekciya/unichtozhenie-tarakanov/](https://cleacom.ru/dezinsekciya/unichtozhenie-tarakanov/)
+* Удаление плесени: обработка квартиры, ванны, санузлов, стен, потолка от черного грибка - [https://cleacom.ru/udalenie-pleseni/](https://cleacom.ru/udalenie-pleseni/) 
+* Удаление неприятного запаха: дезинфекция помещений озоном или туманом, уничтожение пахучих веществ - [https://cleacom.ru/udalenie-zapahov/](https://cleacom.ru/udalenie-zapahov/)
 
 ### Наши сотрудники
 В компании Cleacom работает команда высококвалифицированных специалистов, прошедших строгий отбор и обучение. Мы уверены, что клининг – это не просто работа, а искусство, требующее знаний, навыков и ответственности. Наш персонал использует только проверенные и безопасные моющие средства, современные технологии и оборудование, что гарантирует высокий результат в каждом проекте.
