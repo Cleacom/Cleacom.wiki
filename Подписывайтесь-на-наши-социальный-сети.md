@@ -1,0 +1,5 @@
+* [Телеграм Дезинсекция](https://t.me/s/unichtozhenie_klopov_tarakanov/)
+* [Pinterest](https://ru.pinterest.com/cleacom98/)
+* [Dzen](https://dzen.ru/cleacom)
+* [Вконтакте](https://vk.com/cleacom)
+* [Mirtesen](https://cleacom.mirtesen.ru/)
